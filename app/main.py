@@ -13,4 +13,4 @@ app.include_router(api_router)
 
 @app.get("/", tags=["health"])
 def home() -> dict[str, str]:
-    return {"message": "healty"}
+    return {"message": "healty"} 
