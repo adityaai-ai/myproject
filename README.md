@@ -2,6 +2,29 @@
 
 A FastAPI starter with a responsive server-rendered store dashboard, PostgreSQL persistence, and versioned API endpoints.
 
+## Project structure
+
+```text
+.
+├── app/
+│   ├── api/routes/       # Versioned user and product endpoints
+│   ├── core/             # Application configuration
+│   ├── db/               # SQLAlchemy base and database sessions
+│   ├── models/           # PostgreSQL table models
+│   ├── schemas/           # Request and response schemas
+│   ├── services/          # Database operations
+│   ├── static/            # Dashboard styles
+│   ├── templates/         # Server-rendered dashboard
+│   ├── main.py            # FastAPI application
+│   └── web.py             # Dashboard route
+├── migrations/            # Alembic migration environment and revisions
+├── tests/                 # API and dashboard tests
+├── Dockerfile
+├── docker-compose.yml
+├── alembic.ini
+└── requirements.txt
+```
+
 ## Run with Docker
 
 From this directory, start the API and PostgreSQL:
