@@ -3,3 +3,7 @@ uvicorn[standard]
 email-validator
 pytest
 httpx
+sqlalchemy
+psycopg[binary]
+alembic
+jinja2
